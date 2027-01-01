@@ -15,10 +15,10 @@
     "start": "node lib/start.js"
   },
   "dependencies": {
-    "@gear-js/api": "^0.38.0",
-    "@polkadot/types": "11.0.1",
+    "@gear-js/api": "^0.45.0",
+    "@polkadot/types": "11.3.1",
     "@polkadot/api": "^11.0.1",
-    "sails-js": "0.1.4",
+    "sails-js": "0.5.1",
     "@subsquid/archive-registry": "^3.3.0",
     "@subsquid/graphql-server": "^4.5.0",
     "@subsquid/ss58": "^2.0.1",
@@ -27,7 +27,7 @@
     "@subsquid/typeorm-store": "^1.2.4",
     "dotenv": "^16.3.1",
     "lodash": "^4.17.21",
-    "pg": "8.11.3",
+    "pg": "8.23.1",
     "type-graphql": "^1.2.0-rc.1",
     "typeorm": "^0.3.19",
     "uuid": "^9.0.1"
